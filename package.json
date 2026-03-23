@@ -6,17 +6,17 @@
   ],
   "type": "module",
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.2.32",
-    "@anthropic-ai/sdk": "^0.73.0",
-    "change-case": "^5.4.4"
+    "@agentclientprotocol/sdk": "^0.16.1"
   },
   "peerDependencies": {
     "@mariozechner/pi-ai": "^0.52.0",
-    "@mariozechner/pi-coding-agent": "^0.52.0"
+    "@mariozechner/pi-coding-agent": "^0.52.0",
+    "@mariozechner/pi-tui": "^0.52.0"
   },
   "devDependencies": {
     "@mariozechner/pi-ai": "^0.52.0",
     "@mariozechner/pi-coding-agent": "^0.52.0",
+    "@mariozechner/pi-tui": "^0.52.0",
     "@types/node": "^24.3.0"
   },
   "pi": {
